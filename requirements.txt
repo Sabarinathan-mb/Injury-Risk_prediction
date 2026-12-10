@@ -1,0 +1,11 @@
+# Flask builds the web application and serves the HTML page.
+flask
+
+# pandas helps us load, store, and save table-shaped data.
+pandas
+
+# scikit-learn gives us the Random Forest model and evaluation tools.
+scikit-learn
+
+# numpy is a common scientific library used under the hood by pandas and scikit-learn.
+numpy
